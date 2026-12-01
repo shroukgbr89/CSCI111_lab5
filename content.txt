@@ -1,0 +1,15 @@
+Hello, World!
+This is a test.
+Welcome to Linux.
+Linux is an operating system.
+We are learning Linux commands.
+The terminal is very useful.
+We can create files using touch.
+We can write text using echo.
+We can display files using cat.
+We can copy files using cp.
+We can move files using mv.
+We can delete files using rm.
+We can create directories using mkdir.
+Linux commands make our work easier.
+Keep practicing Linux!
